@@ -37,6 +37,20 @@
     <td width="33%" align="center">
       <b>🌍 Timezone Availability</b><br/>
       US & EU Overlap / High Autonomy / Global Remote
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>💹 <a href="https://github.com/pradeepthallapelly369/indian-stock-market-lakehouse-pipeline">Indian Stock Market Lakehouse Pipeline</a></h3>
+        <img src="https://img.shields.io/badge/Architecture-Medallion_Lakehouse-FF3621?style=flat-square" />
+        <img src="https://img.shields.io/badge/Analytics-NSE_%2F_BSE-FF9800?style=flat-square" />
+      </div>
+      <br/>
+      <ul>
+        <li><b>Automated Market Ingestion</b>: End-to-end NSE/BSE data pipeline with Bronze-Silver-Gold transformations.</li>
+        <li><b>Technical Indicator Engineering</b>: Reproducible indicator computation feeding quant research &amp; BI analytics.</li>
+      </ul>
+      <p align="center">
+        <a href="https://github.com/pradeepthallapelly369/indian-stock-market-lakehouse-pipeline"><b>💻 Explore Repository »</b></a>
+      </p>
     </td>
   </tr>
 </table>
@@ -87,19 +101,19 @@
   <tr>
     <td width="50%" valign="top">
       <div align="center">
-        <h3>🌐 <a href="https://github.com/pradeepthallapelly369/GlobalCareer-AI-Engine">GlobalCareer AI Engine</a></h3>
-        <img src="https://img.shields.io/badge/AutoOps-Job_Discovery-3B82F6?style=flat-square&logo=python" />
-        <img src="https://img.shields.io/badge/Currency-USD_%7C_EUR_%7C_GBP-10B981?style=flat-square" />
-        <img src="https://img.shields.io/badge/ATS_Scoring-JD_Alignment-FF6B6B?style=flat-square" />
+        <h3>🌐 <a href="https://github.com/pradeepthallapelly369/BharatAlpha-AI-Trading-Engine/tree/main/projects/omniroute-nexus">Nexus &amp; OmniRoute MCP Bridge</a></h3>
+        <img src="https://img.shields.io/badge/CI_Gate-6%2F6_Passed-10B981?style=flat-square" />
+        <img src="https://img.shields.io/badge/Catalog-528_Models-7C3AED?style=flat-square" />
+        <img src="https://img.shields.io/badge/Tests-16%2F16_Passing-00E676?style=flat-square" />
       </div>
       <br/>
       <ul>
-        <li><b>Autonomous Scouting</b>: Multi-portal scraper dedicated to global remote USD/EUR and visa-sponsored opportunities.</li>
-        <li><b>JD-Based ATS Optimizer</b>: Contextual LLM tailoring resumes, matching keywords, and generating recruiter pitches.</li>
-        <li><b>Application Lifecycle Tracker</b>: Full SQLite pipeline tracking applications from lead to interview.</li>
+        <li><b>Zero-Dependency SSE Bridge</b>: Pure Python stdlib proxy translating OpenAI Responses API &amp; tool calls to chat completions with HTTP 402 auto-scaling.</li>
+        <li><b>MCP JSON-RPC Server</b>: Exposes Claude, GPT, Grok &amp; Astra aliases over stdio (`agents/mcp/mcp_omniroute_server.py`) with proxy bypass safety.</li>
+        <li><b>Automated Pre-Flight Governance</b>: 6-gate CI runner enforcing root hygiene, secret isolation, syntax checks, PII scrubbing &amp; skill indexing.</li>
       </ul>
       <p align="center">
-        <a href="https://github.com/pradeepthallapelly369/GlobalCareer-AI-Engine"><b>💻 Explore Repository »</b></a>
+        <a href="https://github.com/pradeepthallapelly369/BharatAlpha-AI-Trading-Engine/tree/main/projects/omniroute-nexus"><b>💻 Explore Architecture »</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -139,6 +153,56 @@
     </td>
     <td width="50%" valign="top">
       <div align="center">
+        <h3>🐦 <a href="https://github.com/pradeepthallapelly369/BharatAlpha-AI-Trading-Engine/tree/main/projects/colibri-studio">Colibrì Studio — 5-Tier MoE Orchestrator</a></h3>
+        <img src="https://img.shields.io/badge/Engine-Pure_C_Colibri-7C3AED?style=flat-square" />
+        <img src="https://img.shields.io/badge/Routing-5_Memory_Tiers-00F2FE?style=flat-square" />
+      </div>
+      <br/>
+      <ul>
+        <li><b>Complexity-Aware Auto-Router</b>: Routes prompts across 5 MoE tiers (7B edge to frontier) based on code, math &amp; reasoning complexity.</li>
+        <li><b>Hardware &amp; NVMe Guardrails</b>: Live RAM and disk telemetry preventing exhaustion during sparse weight streaming.</li>
+        <li><b>Live Cortex Visualizer</b>: HTML5 Canvas rendering RAM cache hits vs. NVMe expert activations in real time.</li>
+      </ul>
+      <p align="center">
+        <a href="https://github.com/pradeepthallapelly369/BharatAlpha-AI-Trading-Engine/tree/main/projects/colibri-studio"><b>💻 Explore Architecture »</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>📊 <a href="https://github.com/pradeepthallapelly369/fabric-powerbi-pipeline">Microsoft Fabric &amp; Power BI Pipeline</a></h3>
+        <img src="https://img.shields.io/badge/Cloud-Microsoft_Fabric-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+        <img src="https://img.shields.io/badge/BI-Semantic_Model-10B981?style=flat-square" />
+      </div>
+      <br/>
+      <ul>
+        <li><b>End-to-End Analytics Pipeline</b>: Automated ingestion, lakehouse modeling &amp; Power BI semantic layer delivery.</li>
+        <li><b>Enterprise BI Craft</b>: Star-schema design, DAX optimization &amp; reproducible deployment structure.</li>
+      </ul>
+      <p align="center">
+        <a href="https://github.com/pradeepthallapelly369/fabric-powerbi-pipeline"><b>💻 Explore Repository »</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>🎙️ <a href="https://github.com/pradeepthallapelly369/BharatAlpha-AI-Trading-Engine/tree/main/projects/voice-agent">Antigravity Voice Agent &amp; Chat UI</a></h3>
+        <img src="https://img.shields.io/badge/Macros-%3C10ms_Local-00E676?style=flat-square" />
+        <img src="https://img.shields.io/badge/UI-Node_%2B_SQLite-3B82F6?style=flat-square" />
+      </div>
+      <br/>
+      <ul>
+        <li><b>Dual-Path Latency Split</b>: Local VAD OS macros (&lt;10ms) bypass cloud roundtrips while coding tasks route via FastAPI gateway.</li>
+        <li><b>Real-Time Token Telemetry</b>: Companion Node.js/SQLite dashboard tracking session usage locally with env-injected auth.</li>
+      </ul>
+      <p align="center">
+        <a href="https://github.com/pradeepthallapelly369/BharatAlpha-AI-Trading-Engine/tree/main/projects/voice-agent"><b>💻 Explore Architecture »</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
         <h3>🎯 <a href="https://github.com/pradeepthallapelly369/QlikHunter-Automation-Engine">QlikHunter Automation Engine</a></h3>
         <img src="https://img.shields.io/badge/Scout-Autonomous-FF6B6B?style=flat-square&logo=python" />
         <img src="https://img.shields.io/badge/Alerts-Jinja2_HTML_Digest-3B82F6?style=flat-square" />
@@ -151,6 +215,21 @@
       </ul>
       <p align="center">
         <a href="https://github.com/pradeepthallapelly369/QlikHunter-Automation-Engine"><b>💻 Explore Repository »</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>💹 <a href="https://github.com/pradeepthallapelly369/indian-stock-market-lakehouse-pipeline">Indian Stock Market Lakehouse Pipeline</a></h3>
+        <img src="https://img.shields.io/badge/Architecture-Medallion_Lakehouse-FF3621?style=flat-square" />
+        <img src="https://img.shields.io/badge/Analytics-NSE_%2F_BSE-FF9800?style=flat-square" />
+      </div>
+      <br/>
+      <ul>
+        <li><b>Automated Market Ingestion</b>: End-to-end NSE/BSE data pipeline with Bronze-Silver-Gold transformations.</li>
+        <li><b>Technical Indicator Engineering</b>: Reproducible indicator computation feeding quant research &amp; BI analytics.</li>
+      </ul>
+      <p align="center">
+        <a href="https://github.com/pradeepthallapelly369/indian-stock-market-lakehouse-pipeline"><b>💻 Explore Repository »</b></a>
       </p>
     </td>
   </tr>
